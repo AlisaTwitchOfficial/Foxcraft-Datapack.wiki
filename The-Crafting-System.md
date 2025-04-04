@@ -94,3 +94,15 @@ This Recipe Costs 190 Rubidus Pestis points or 190 Rubidus Pestis Bottles.
 
 The Talisman of pestilence is obtained by combining a Condensed Extract Of Unlife and a World Seed.
 This Recipe Costs 40 Rubidus Pestis points or 40 Rubidus Pestis Bottles.
+
+***
+### Experience
+
+The Talisman of pestilence is obtained by combining a World Seed and a Glowstone Dust.
+This Recipe Costs [] Rubidus Pestis points or [] Rubidus Pestis Bottles.
+
+***
+### Chunk loader minecart
+
+The Talisman of pestilence is obtained by combining a [] and a [].
+This Recipe Costs [] Rubidus Pestis points or [] Rubidus Pestis Bottles.
